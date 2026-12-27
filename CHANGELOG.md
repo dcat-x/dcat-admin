@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- 升级内置 jQuery 3.4.1 至 3.8.0，修复 CVE-2020-11022 / CVE-2020-11023（#7）。升级后需执行 `php artisan vendor:publish --tag=dcat-admin-assets --force` 重新发布静态资源；jQuery 3.5 起不再自动展开 `<div/><span/>` 形式的自闭合标签，自定义代码请改用完整闭合标签
+
 ## [2.0.5] - 2026-11-24
 
 ### Fixed
