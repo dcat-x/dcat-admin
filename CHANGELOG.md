@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.6] - 2026-12-27
+
+### Fixed
+
+- 升级内置 jQuery 至 3.8.0 修复 XSS 漏洞
+
 ### Security
 
 - 升级内置 jQuery 3.4.1 至 3.8.0，修复 CVE-2020-11022 / CVE-2020-11023（#7）。升级后需执行 `php artisan vendor:publish --tag=dcat-admin-assets --force` 重新发布静态资源；jQuery 3.5 起不再自动展开 `<div/><span/>` 形式的自闭合标签，自定义代码请改用完整闭合标签
@@ -577,7 +583,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Minimum PHP version requirement raised to 8.2
 - Minimum Laravel version requirement raised to 12.0
 
-[Unreleased]: https://github.com/dcat-x/dcat-admin/compare/v2.0.5...HEAD
+[Unreleased]: https://github.com/dcat-x/dcat-admin/compare/v2.0.6...HEAD
+[2.0.6]: https://github.com/dcat-x/dcat-admin/compare/v2.0.5...v2.0.6
 [2.0.5]: https://github.com/dcat-x/dcat-admin/compare/v2.0.4...v2.0.5
 [2.0.4]: https://github.com/dcat-x/dcat-admin/compare/v2.0.3...v2.0.4
 [2.0.3]: https://github.com/dcat-x/dcat-admin/compare/v2.0.2...v2.0.3
