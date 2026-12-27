@@ -836,7 +836,6 @@ class EloquentRepository extends Repository implements TreeRepository
 
             switch (true) {
                 case $relation instanceof Relations\BelongsToMany:
-                case $relation instanceof Relations\MorphToMany:
                     if (isset($prepared[$name])) {
                         $relation->sync($prepared[$name]);
                     }
@@ -860,7 +859,6 @@ class EloquentRepository extends Repository implements TreeRepository
                     $related->save();
                     break;
                 case $relation instanceof BelongsTo:
-                case $relation instanceof Relations\MorphTo:
 
                     $parent = $model->$relationName;
 
